@@ -1,3 +1,5 @@
+Applications that show individual sections of functionality. Each application uses Tkinter for a functional UI that is used for deploy contracts, store data, mint NFTs, or retrieved transaction history from the blockchain.
+
 ### Setup
 
 * run the command
