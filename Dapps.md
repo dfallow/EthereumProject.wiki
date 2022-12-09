@@ -1,5 +1,3 @@
-## Dapps (Decentralized Applications)
-
 ### Setup
 
 * run the command
