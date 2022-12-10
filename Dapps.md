@@ -9,7 +9,7 @@ sudo python3 setup.py install
 * All dapps are located in /EthereumProject/dapps/
 * Dapp functionality is contained within a library located in /EthereumProject/library/
 
-### registerMachine.py (dapp1)
+### Dapp 1 - registerMachine.py
 1. Run File
    - Console will show a list of account addresses to use (they are the same as the ones in Ganache workspace)
 2. Deploy/Transfer Contract
@@ -26,7 +26,7 @@ sudo python3 setup.py install
    - Enter Token ID
    - Click "Transfer Token"
 
-### createPrescription.py (dapp2)
+### Dapp 2 - createPrescription.py
 1. Run the file
    - Console will show a list of account addresses to use
 2. Deploy Contract
@@ -40,7 +40,7 @@ sudo python3 setup.py install
 	   - This will upload prescription file to IPFS and mint an NFT associated to it to the blockchain
 
 
-### uploadMachineFiles.py (dapp3)
+### Dapp 3 - uploadMachineFiles.py
 1. Run the file
    - Console will show a list of account addresses to use
 2. Deploy Contract
@@ -61,7 +61,7 @@ sudo python3 setup.py install
    - Click "Transfer NFTs"
    
 
-### addNewPatient.py (dapp4)
+### Dapp 4 - addNewPatient.py
 1. Run the file
    - Console will show a list of account addresses to use
 2. Deploy Contract
@@ -74,7 +74,7 @@ sudo python3 setup.py install
 		   - If yes, it will return data contract and prescription contract addresses on the blockchain associated with this patient
 		   - If no, new data and prescription contracts will be deployed to the blockchain and their addresses will be returned
 
-###  getContractNFTs.py (dapp5)
+### Dapp 5 - getContractNFTs.py
 1. Run the file
 2. Select contract type
 3. Click "Get Contract History"
