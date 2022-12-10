@@ -10,6 +10,9 @@ sudo python3 setup.py install
 * Dapp functionality is contained within a library located in /EthereumProject/library/
 
 ### Dapp 1 - registerMachine.py
+
+<img src="https://github.com/dfallow/EthereumProject/blob/main/Screenshots/Daap1.png" width="400" height="250">
+
 1. Run File
    - Console will show a list of account addresses to use (they are the same as the ones in Ganache workspace)
 2. Deploy/Transfer Contract
@@ -27,6 +30,9 @@ sudo python3 setup.py install
    - Click "Transfer Token"
 
 ### Dapp 2 - createPrescription.py
+
+<img src="https://github.com/dfallow/EthereumProject/blob/main/Screenshots/Daap2.png" width="400" height="250">
+
 1. Run the file
    - Console will show a list of account addresses to use
 2. Deploy Contract
@@ -41,6 +47,9 @@ sudo python3 setup.py install
 
 
 ### Dapp 3 - uploadMachineFiles.py
+
+<img src="https://github.com/dfallow/EthereumProject/blob/main/Screenshots/Daap3.png" width="400" height="250">
+
 1. Run the file
    - Console will show a list of account addresses to use
 2. Deploy Contract
@@ -62,6 +71,9 @@ sudo python3 setup.py install
    
 
 ### Dapp 4 - addNewPatient.py
+
+<img src="https://github.com/dfallow/EthereumProject/blob/main/Screenshots/Daap4.png" width="200" height="300">
+
 1. Run the file
    - Console will show a list of account addresses to use
 2. Deploy Contract
@@ -75,6 +87,9 @@ sudo python3 setup.py install
 		   - If no, new data and prescription contracts will be deployed to the blockchain and their addresses will be returned
 
 ### Dapp 5 - getContractNFTs.py
+
+<img src="https://github.com/dfallow/EthereumProject/blob/main/Screenshots/Daap5.png" width="400" height="250">
+
 1. Run the file
 2. Select contract type
 3. Click "Get Contract History"
