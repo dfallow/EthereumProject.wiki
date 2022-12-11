@@ -2,8 +2,7 @@ A decentralized platform web application based on the Ethereum blockchain, a blo
 
 Besides, it allows users to check on their own NFT tokens, and easily search and browse the transactions and blocks. It can provide information about each transaction, such as the hash, timestamp, transaction event and token ownership. Additionally, it will display the addresses of both the sender and receiver in each transaction, which secures authenticity on the blockchain.
 
-### Setup
-### Installation
+### Setup and Installation
 
 To install IPFS, enter these commands:
 ```
