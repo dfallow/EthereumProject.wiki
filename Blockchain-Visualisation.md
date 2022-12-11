@@ -58,19 +58,24 @@ python3 EthereumProject/App/connection/connection.py
 
 <img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909151-da905cd7-164e-4020-8997-899b8b4ec255.png">
 
-<img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909234-76331097-6467-4553-8c48-1a1248ec6cdf.png">
-
-<img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909237-c6c678a2-35ec-49d9-8917-215b37750d81.png">
-
-<img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909242-69655411-dc4d-42c7-bb9e-631d5f0d9345.png">
-
 1. Login
   - Login with different account to view the own tokens and account's activity from different perspective
+
+<img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909234-76331097-6467-4553-8c48-1a1248ec6cdf.png">
+
+
 2. Collection
   - View all the tokens that current user owns
   - Click the token to view the information and activity of the selected token
+
+<img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909237-c6c678a2-35ec-49d9-8917-215b37750d81.png">
+
+
 3. Activity
   - View all the activity(Mint, Transfer) related to the user
+
+<img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909242-69655411-dc4d-42c7-bb9e-631d5f0d9345.png">
+
 4. Token details
  - View all the information related the token, such as owner address, token id and previous transaction history
 
