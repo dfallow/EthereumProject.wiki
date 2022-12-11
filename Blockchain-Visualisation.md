@@ -34,7 +34,43 @@ python3 EthereumProject/App/connection/connection.py
 ### Main page
 <img width="400" height="250" alt="螢幕截圖 2022-12-11 下午2 21 18" src="https://user-images.githubusercontent.com/70948419/206906752-6e8652bd-643c-42ce-9dfa-b78f598ee205.png">
 
+[Dapp functions](https://github.com/dfallow/EthereumProject/wiki/Dapps#dapp-1---registermachinepy)
+- Register a machine(for manufacturer)
+- Patient Registration
+- Issue prescriptions
+- Store machine data
 
+### Blockchain Explorer
 
+<img width="400" height="250" src="https://user-images.githubusercontent.com/70948419/206907198-0e8f8965-4282-4847-aa0f-87a0a4b67261.png">
 
+1. Display all the valid transaction history on the blockchain
+  - Each row will show the transaction hash, event, block number, age, sender and receiver
+  - Click the transaction hash to view the transaction details
+
+<img width="400" height="250" src="https://user-images.githubusercontent.com/70948419/206907602-babe65bc-953b-4a6d-ae76-82aeca2da3b4.png">
+
+2. Display all the information of a single transaction
+  - Provide all the details of this single transaction
+  - Click the contract address to view all the transaction history of the contract address
+
+### Check Your NFT
+
+<img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909151-da905cd7-164e-4020-8997-899b8b4ec255.png">
+
+<img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909234-76331097-6467-4553-8c48-1a1248ec6cdf.png">
+
+<img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909237-c6c678a2-35ec-49d9-8917-215b37750d81.png">
+
+<img width="450" height="250" src="https://user-images.githubusercontent.com/70948419/206909242-69655411-dc4d-42c7-bb9e-631d5f0d9345.png">
+
+1. Login
+  - Login with different account to view the own tokens and account's activity from different perspective
+2. Collection
+  - View all the tokens that current user owns
+  - Click the token to view the information and activity of the selected token
+3. Activity
+  - View all the activity(Mint, Transfer) related to the user
+4. Token details
+ - View all the information related the token, such as owner address, token id and previous transaction history
 
