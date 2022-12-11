@@ -26,3 +26,15 @@ To start Ganache, create a workspace
 
 <img src="https://trufflesuite.com/img/docs/ganache/ganache-home-empty.png" width="400" height="250">
 
+### Run application
+To start application:
+```
+python3 EthereumProject/App/connection/connection.py
+```
+### Main page
+<img width="400" height="250" alt="螢幕截圖 2022-12-11 下午2 21 18" src="https://user-images.githubusercontent.com/70948419/206906752-6e8652bd-643c-42ce-9dfa-b78f598ee205.png">
+
+
+
+
+
